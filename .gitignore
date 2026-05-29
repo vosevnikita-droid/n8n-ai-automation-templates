@@ -1,0 +1,21 @@
+# Environment secrets
+.env
+*.env
+.env.local
+*.env.local
+
+# n8n data volume (SQLite DB, encryption key, credentials)
+n8n_data/
+.n8n/
+
+# Docker leftovers
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
